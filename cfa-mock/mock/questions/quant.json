@@ -1,0 +1,100 @@
+[
+[
+"A test of whether a fund's mean excess return is greater than zero should use which null hypothesis?",
+"The mean excess return is less than or equal to zero",
+"The mean excess return is greater than zero",
+"The mean excess return is not equal to zero",
+"The claim to be supported goes in the alternative; the null carries the equality."
+],
+[
+"A Type I error occurs when an analyst:",
+"Rejects a true null hypothesis",
+"Fails to reject a false null hypothesis",
+"Rejects a false null hypothesis",
+"The significance level is the probability of a Type I error."
+],
+[
+"Holding sample size constant, lowering the significance level from 5% to 1% will:",
+"Increase the probability of a Type II error",
+"Increase the probability of a Type I error",
+"Increase the power of the test",
+"A stricter rejection threshold reduces Type I error and power."
+],
+[
+"A return distribution with a long left tail is best described as:",
+"Negatively skewed, with the mean typically below the median",
+"Positively skewed, with the mean typically above the median",
+"Symmetric with excess kurtosis of zero",
+"Extreme losses pull the mean below the median."
+],
+[
+"A distribution with positive excess kurtosis, compared with a normal distribution of equal variance, has:",
+"Fatter tails",
+"Thinner tails",
+"A lower peak and thinner tails",
+"Leptokurtic distributions give more weight to extreme outcomes."
+],
+[
+"By the central limit theorem, the distribution of the sample mean approaches normal when:",
+"The sample is large and the population has finite variance",
+"The population itself is normal only",
+"The sample standard deviation is zero",
+"No normality of the population is required for large samples."
+],
+[
+"If asset prices are lognormally distributed, continuously compounded returns are:",
+"Normally distributed",
+"Lognormally distributed",
+"Uniformly distributed",
+"A variable is lognormal when its natural log is normal."
+],
+[
+"The coefficient of determination of a simple linear regression is 0.64. The absolute value of the correlation between the variables is:",
+"0.80",
+"0.64",
+"0.41",
+"In simple regression R-squared equals the squared correlation."
+],
+[
+"Which is an assumption of the simple linear regression model?",
+"The residual variance is constant across observations",
+"The independent variable must be normally distributed",
+"Residuals are correlated with each other",
+"Homoskedasticity and independent residuals are standard assumptions."
+],
+[
+"Selecting only funds that still exist when studying ten-year performance introduces:",
+"Survivorship bias, likely overstating average returns",
+"Look-ahead bias, likely understating returns",
+"Time-period bias, with no effect on returns",
+"Failed funds are excluded, raising the measured average."
+],
+[
+"A Monte Carlo simulation differs from historical simulation mainly because it:",
+"Draws from assumed probability distributions",
+"Uses only realised past returns",
+"Gives an exact analytical solution",
+"Historical simulation resamples actual data; Monte Carlo relies on specified distributions."
+],
+[
+"If two events are mutually exclusive and each has non-zero probability, they are:",
+"Dependent",
+"Independent",
+"Certain to occur together",
+"Knowing one occurred makes the other impossible, so they cannot be independent."
+],
+[
+"Safety-first criterion: an investor should prefer the portfolio with the:",
+"Highest ratio of expected return above the threshold to standard deviation",
+"Lowest expected return",
+"Highest standard deviation",
+"Roy's ratio maximises the distance from the shortfall level in standard deviations."
+],
+[
+"A nonparametric test is most appropriate when:",
+"The data are ranks",
+"The population is normal and the mean is tested",
+"The sample variance is known exactly",
+"Nonparametric tests handle ranked or ordinal data and weak distributional assumptions."
+]
+]

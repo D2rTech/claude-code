@@ -1,0 +1,114 @@
+[
+[
+"A limit buy order will be executed:",
+"At the limit price or lower",
+"At any available price immediately",
+"Only above the limit price",
+"A limit order controls price but not certainty of execution."
+],
+[
+"In a primary market transaction, the proceeds go to the:",
+"Issuer",
+"Previous investor holding the shares",
+"Exchange",
+"Secondary trades move money between investors."
+],
+[
+"A short seller of a share is most exposed to:",
+"Potentially unlimited loss",
+"A loss limited to the sale proceeds",
+"No risk if margin is posted",
+"The share price has no upper bound."
+],
+[
+"A market-capitalisation-weighted index gives the greatest influence to:",
+"Companies with the largest market value",
+"Shares with the highest price",
+"Each company equally",
+"Weights follow price times shares."
+],
+[
+"An equal-weighted index, unless rebalanced:",
+"Drifts away from equal weights as prices move",
+"Never needs attention",
+"Becomes price-weighted",
+"Periodic rebalancing restores equal weights."
+],
+[
+"In a semi-strong efficient market, an investor cannot consistently earn abnormal returns using:",
+"Public information",
+"Only private information",
+"Any information including inside information",
+"Public data, past prices included, is already reflected."
+],
+[
+"Evidence that past price patterns predict profits after costs would contradict:",
+"Weak-form efficiency",
+"Only strong-form efficiency",
+"No form of efficiency",
+"All three forms include past market data."
+],
+[
+"A preference share with a cumulative feature requires that:",
+"Missed dividends be paid before common dividends",
+"Holders vote on all board seats",
+"The share be repaid at a fixed date",
+"Arrears accumulate and rank ahead of common dividends."
+],
+[
+"An industry is most likely to be cyclical if demand for its products:",
+"Is deferrable and sensitive to income",
+"Is for daily necessities",
+"Is fixed by long-term regulation",
+"Durable and discretionary purchases move with the cycle."
+],
+[
+"Which factor most likely increases pricing power in an industry?",
+"High barriers to entry",
+"Undifferentiated products",
+"Low switching costs for customers",
+"Barriers protect incumbents from new competition."
+],
+[
+"In a company's growth stage, an analyst would most likely expect:",
+"Rising sales, improving profitability and little price competition",
+"Falling demand and exit of firms",
+"Very low growth and intense consolidation",
+"Scale lowers cost while demand expands."
+],
+[
+"Enterprise value is most appropriately compared with:",
+"EBITDA",
+"Net income to common shareholders",
+"Dividends per share",
+"Enterprise value belongs to all capital providers, so use a pre-interest measure."
+],
+[
+"In a three-stage dividend model, the terminal growth rate should most likely:",
+"Not exceed the long-run nominal growth of the economy",
+"Exceed the required return",
+"Equal the current high growth rate",
+"A firm cannot outgrow the economy forever."
+],
+[
+"A call market is one in which:",
+"Orders accumulate and trade at set times at one price",
+"Dealers quote continuously",
+"Only options trade",
+"Batching concentrates liquidity."
+],
+[
+"The free float adjustment in an index excludes shares that:",
+"Are not available to the public for trading",
+"Pay no dividend",
+"Trade above book value",
+"Controlling and strategic holdings are removed."
+],
+[
+"An investor wanting to lock in a sale if a held share falls should place a:",
+"Stop-sell order below the current price",
+"Limit sell order below the current price",
+"Stop-buy order above the current price",
+"The stop triggers once the price falls to the level."
+]
+]

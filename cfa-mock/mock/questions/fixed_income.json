@@ -1,0 +1,100 @@
+[
+[
+"When market yields rise, the price of an option-free fixed-rate bond:",
+"Falls",
+"Rises",
+"Is unchanged",
+"Price and yield move inversely."
+],
+[
+"All else equal, interest rate risk is greatest for a bond with:",
+"Long maturity and low coupon",
+"Short maturity and high coupon",
+"Long maturity and high coupon",
+"More of the value arrives late, raising duration."
+],
+[
+"A callable bond, compared with an otherwise identical option-free bond, has:",
+"A higher yield and lower price",
+"A lower yield and higher price",
+"The same yield",
+"Investors must be paid for giving the issuer the call."
+],
+[
+"The Macaulay duration of a zero-coupon bond equals its:",
+"Time to maturity",
+"Yield to maturity",
+"Modified duration divided by two",
+"There is a single cash flow at maturity."
+],
+[
+"A bond covenant limiting additional borrowing is:",
+"A negative covenant",
+"An affirmative covenant",
+"A sinking fund",
+"Negative covenants restrict issuer actions."
+],
+[
+"The full price of a bond equals the flat price:",
+"Plus accrued interest",
+"Less accrued interest",
+"Plus the coupon rate",
+"Quotes are flat; settlement includes accrued interest."
+],
+[
+"A floating-rate note's periodic coupon is typically:",
+"A market reference rate plus a quoted margin",
+"A fixed percentage of the issue price",
+"Zero until maturity",
+"The reference rate resets each period."
+],
+[
+"An upward-sloping spot curve implies that the forward curve:",
+"Lies above the spot curve",
+"Lies below the spot curve",
+"Equals the par curve",
+"Forward rates must exceed spot rates to raise the average."
+],
+[
+"In a securitisation, the special purpose entity mainly serves to:",
+"Isolate the assets from the originator's bankruptcy",
+"Guarantee a government rating",
+"Remove all prepayment risk",
+"Bankruptcy remoteness protects investors."
+],
+[
+"Prepayment of residential mortgages typically rises when:",
+"Interest rates fall",
+"Interest rates rise",
+"House sales stop",
+"Borrowers refinance at lower rates."
+],
+[
+"Credit spreads on corporate bonds usually:",
+"Widen in economic contractions",
+"Narrow when default risk rises",
+"Are unaffected by liquidity",
+"Investors demand more compensation when conditions weaken."
+],
+[
+"Effective duration is preferred to modified duration for bonds:",
+"With embedded options",
+"With no coupons",
+"Issued by governments",
+"Cash flows change with rates, so curve-based sensitivity is needed."
+],
+[
+"A sinking fund provision most directly reduces:",
+"Credit risk for bondholders",
+"Reinvestment risk for bondholders",
+"The issuer's cash payments before maturity",
+"Scheduled retirement lowers the balance due at maturity."
+],
+[
+"In a repurchase agreement, the haircut is the difference between:",
+"Collateral value and the amount lent",
+"The coupon and the yield",
+"The bid and offer prices",
+"It protects the cash lender."
+]
+]

@@ -1,0 +1,4 @@
+# Only needed for generating new questions; the app itself uses the standard library.
+anthropic>=1.0
+pydantic>=2
+pypdf>=4   # only for PDF sources

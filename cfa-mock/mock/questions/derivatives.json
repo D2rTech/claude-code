@@ -1,0 +1,79 @@
+[
+[
+"The value of a forward contract to both parties at initiation, at the no-arbitrage price, is:",
+"Zero",
+"The spot price",
+"The present value of the forward price",
+"No cash changes hands."
+],
+[
+"Futures differ from forwards mainly because futures are:",
+"Standardised, exchange traded and marked to market daily",
+"Private contracts with no margin",
+"Settled only by physical delivery",
+"Clearinghouses and daily settlement reduce counterparty risk."
+],
+[
+"A pay-fixed interest rate swap gains value when:",
+"Market swap rates rise",
+"Market swap rates fall",
+"Rates are unchanged for the whole term",
+"The fixed payer pays below the new market rate."
+],
+[
+"A plain interest rate swap is economically similar to:",
+"A series of forward rate agreements",
+"A single call option",
+"A zero-coupon bond",
+"Each settlement date resembles a forward rate agreement."
+],
+[
+"The maximum loss of a buyer of a put option is:",
+"The premium paid",
+"The exercise price",
+"Unlimited",
+"Exercise is a right, not an obligation."
+],
+[
+"An increase in the volatility of the underlying will, all else equal:",
+"Raise the value of both calls and puts",
+"Raise calls and lower puts",
+"Lower both",
+"Option holders gain from upside dispersion with limited downside."
+],
+[
+"A higher exercise price, all else equal, results in:",
+"A lower call value and higher put value",
+"A higher call value and lower put value",
+"No change in either",
+"Exercising the call costs more and the put pays more."
+],
+[
+"A protective put consists of:",
+"A long position in the asset and a long put",
+"A short asset and a short put",
+"A long call and a short asset",
+"It insures the downside and keeps upside."
+],
+[
+"A covered call position consists of:",
+"Long asset and short call",
+"Long asset and long call",
+"Short asset and short call",
+"The premium is received in exchange for upside."
+],
+[
+"Arbitrage-free pricing of a forward relies on:",
+"Replication using the underlying and borrowing or lending",
+"Investors' expected returns on the asset",
+"The historical average price",
+"Cost-of-carry replication makes risk preferences irrelevant."
+],
+[
+"A benefit of holding the underlying asset, such as dividends, will:",
+"Lower the forward price",
+"Raise the forward price",
+"Not affect the forward price",
+"Benefits reduce the net cost of carry."
+]
+]
